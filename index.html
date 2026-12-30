@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Rubén Báez Ruiz, periodista deportivo</title><meta name="description" content="Periodista deportivo. Cuento en textos, gráficos y vídeos el fútbol, la cantera, el baloncesto y lo que pasa dentro de un club."><link rel="canonical" href="https://rubenbaezruiz.com/"><meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Rubén Báez Ruiz"><meta property="og:title" content="Rubén Báez Ruiz, periodista deportivo"><meta property="og:description" content="Periodista deportivo. Cuento en textos, gráficos y vídeos el fútbol, la cantera, el baloncesto y lo que pasa dentro de un club."><meta property="og:url" content="https://rubenbaezruiz.com/"><meta property="og:image" content="https://rubenbaezruiz.com/compartir/inicio.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="icono.png"><link rel="apple-touch-icon" href="icono.png"><script>if(location.protocol!=='file:'&&location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Bebas;src:url(fuentes/BebasNeue-Regular.ttf)}
+@font-face{font-family:Barlow;src:url(fuentes/BarlowCondensed-Medium.ttf);font-weight:500}
+@font-face{font-family:Barlow;src:url(fuentes/BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Newsreader;src:url(fuentes/newsreader.woff2);font-weight:200 800}
+@font-face{font-family:Newsreader;src:url(fuentes/newsreader-italic.woff2);font-weight:200 800;font-style:italic}
+:root{--f:#f5f3ef;--t:#1b1716;--s:#6b625d;--ac:#8e0727;--l:#a79d95;--fil:#cfc7bf;--amb:#ffd9a0;--lado:clamp(1.15rem,4.5vw,4.5rem);--con:Barlow,Arial Narrow,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 1.1rem/1.45 Newsreader,Georgia,serif;background:var(--f);color:var(--t)}
+a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}img{display:block}:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:1rem var(--lado) .8rem;font:600 1.12rem var(--con);background:var(--f)}
+.marca{display:flex;align-items:center;gap:.85rem;text-decoration:none}.marca i{height:2.3rem;width:2.2rem;background:url(img/logo-granate.svg) center/contain no-repeat}header nav{display:flex;gap:.6rem}header nav a{text-decoration:none;padding:.42rem 1rem .46rem;border:1.5px solid var(--ac);color:var(--ac);transition:background .2s,color .2s}header nav .lleno,header nav a:hover{background:var(--ac);color:var(--f)}header nav .lleno:hover{background:#6b041d}
+section{min-height:100svh;padding:5rem var(--lado) 2rem;display:grid;align-items:center}
+h1,h2.g{font:400 clamp(3.2rem,min(5.2vw,9svh),5.8rem)/.99 Bebas,Impact,sans-serif}
+h2.g{text-wrap:balance}h1 button{all:unset;display:block;text-wrap:balance;cursor:pointer;transition:color .2s,opacity .2s}h1 button:hover,h1 .on{color:var(--ac)}h1:has(.on) button:not(.on){opacity:.35}h1 button:focus-visible{outline:2px solid var(--ac)}
+.suave{color:var(--s)}.oficio{margin-top:.8rem;max-width:44ch}.abierto{margin-top:.7rem;font:600 1.12rem/1.3 var(--con)}
+.guia{position:absolute;left:0;right:0;bottom:calc(100% + .7rem);text-align:center;font:600 1.12rem/1.2 var(--con);color:var(--s)}
+#once{grid-template-columns:minmax(0,.62fr) minmax(0,1fr);column-gap:clamp(1.5rem,4vw,4rem)}
+.cancha{grid-column:2;grid-row:1/3;justify-self:end;width:100%;max-width:max(42rem,calc((100svh - 9.4rem)*1.389));padding-top:1.6rem}
+.campo{position:relative;width:100%;aspect-ratio:150/108}.campo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.j{position:absolute;transform:translate(-50%,-50%);width:max-content;max-width:7.65em;padding:.52em .58em .56em;background:#fff;box-shadow:0 0 0 1px #ddd6ce;text-align:center;text-decoration:none;text-transform:uppercase;text-wrap:balance;font:600 clamp(.84rem,1.24vw,1.45rem)/1.04 var(--con);letter-spacing:.015em;transition:opacity .25s,background .2s,color .2s}
+.j:after{content:"";display:block;width:1.9rem;height:2px;background:#b3123a;margin:.42rem auto 0;transition:width .25s,background .2s}
+.campo:not(.filtro) .j.on,.j:hover,.filtro .linea{background:var(--ac);color:var(--f);box-shadow:none}.campo:not(.filtro) .j.on:after,.j:hover:after,.filtro .linea:after{background:var(--amb);width:3.4rem}
+.filtro .j:not(.linea){opacity:.22}
+.ficha{align-self:start;margin-top:1.4rem;border-top:1px solid var(--fil);padding-top:1.3rem;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:1.3rem;min-height:14rem;align-content:start}
+.ficha>*{grid-column:2}.ficha img{grid-column:1;grid-row:1/6;width:8rem;height:auto;max-height:12rem;object-fit:contain;object-position:left top}.ficha.sin{grid-template-columns:minmax(0,1fr)}.ficha.sin>*{grid-column:1}
+.ficha h2{font:600 1.75rem/1.08 var(--con);text-wrap:balance}.ficha p{font-style:italic;font-size:1.22rem;line-height:1.34;margin:.5rem 0 1rem}.ficha.sin p{font-size:1.45rem;line-height:1.26}
+.pie{font:500 1.08rem var(--con);color:var(--s)}.ficha a{justify-self:start;font:600 1.15rem var(--con);color:var(--ac);margin-top:.7rem}
+/* Yo */
+#yo{padding:4.1rem 0 2rem;grid-template-rows:minmax(12rem,34svh) auto;align-items:start}
+#yo .estadio{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.fila{display:grid;grid-template-columns:clamp(14rem,20vw,18.5rem) minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(1.5rem,3.6vw,3.6rem);padding:0 var(--lado)}
+.fila figure{margin-top:-7.5rem;position:relative}.fila figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:80% 30%;border:6px solid var(--f);border-bottom-width:0}.fila figcaption{font-size:.95rem;color:var(--s);margin:.5rem 0 0 6px}
+.fila h2 span{display:block;text-wrap:balance}.fila h2{font-size:clamp(2.5rem,min(3.5vw,6.4svh),4.2rem)}.fila>*{padding-top:1.7rem}.fila figure{padding-top:0}.fila .yo p{margin-top:.9rem;max-width:44ch}
+.aporto{list-style:none;padding-left:0}.aporto li{display:grid;grid-template-columns:6.6rem minmax(0,1fr);align-items:baseline;column-gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--fil)}.aporto li:first-child{padding-top:.3rem}
+.aporto h3{font:500 1.12rem/1.2 var(--con);color:var(--s)}.aporto a,.aporto b{justify-self:start;font:600 1.36rem/1.2 var(--con)}.aporto a{color:var(--ac)}.aporto p{grid-column:2;color:var(--s);margin-top:.15rem}
+/* Quinteto */
+#cinco{grid-template-columns:minmax(0,1fr) minmax(0,.62fr);column-gap:clamp(1.5rem,5vw,5rem)}
+#cinco .campo{aspect-ratio:150/94}#cinco .j{min-width:6.6em;font-size:clamp(1rem,1.42vw,1.65rem)}#cinco p{margin-top:1rem;max-width:36ch}.correo{display:inline-block;margin-top:1.6rem;font:600 clamp(1.4rem,2vw,1.9rem) var(--con);color:var(--ac)}
+.redes{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;font:600 1.12rem var(--con)}.redes:target{outline:2px solid var(--ac);outline-offset:8px}.legal{font-size:.95rem;color:var(--s);margin-top:2.4rem!important}
+@media (min-width:901px) and (min-height:700px){html{scroll-snap-type:y proximity}section{scroll-snap-align:start}}
+@media (max-width:1150px) and (min-width:901px){.fila{grid-template-columns:14rem minmax(0,1fr)}.aporto{grid-column:1/3}}
+@media (min-width:901px) and (max-height:700px){#once{padding-top:4.4rem;padding-bottom:1rem}.ficha{margin-top:.9rem;padding-top:.9rem;min-height:12.5rem}}
+@media (max-width:900px){
+ #once,#cinco{grid-template-columns:minmax(0,1fr);row-gap:1.6rem;align-content:start}.cancha{grid-column:1;grid-row:auto;max-width:none;padding-top:1.6rem}header nav a{padding:.34rem .75rem .38rem}.ficha{margin-top:0}
+ h1,h2.g{font-size:clamp(3rem,15vw,6rem)}h1 br{display:none}
+ .campo{aspect-ratio:100/138;width:calc(100% + var(--lado)*1.3);margin-inline:calc(var(--lado)*-.65);max-width:34rem}#cinco .campo{aspect-ratio:100/92}
+ .j{width:5.1rem;padding:.38rem .1rem .45rem;font-size:.86rem;letter-spacing:0}#cinco .j{min-width:5.4rem;font-size:1rem}
+ #yo{grid-template-rows:15rem auto}.fila{grid-template-columns:minmax(0,1fr);gap:.4rem}.fila figure{width:10.5rem;margin-top:-6rem}.fila h2{font-size:3rem}#cinco{row-gap:0}#cinco .txt{display:contents}#cinco .campo{order:1;margin-block:1.8rem .4rem}#cinco .correo,#cinco .redes,#cinco .legal{order:2;justify-self:start}
+}
+@media (max-width:480px){.marca{max-width:7.6rem;gap:.55rem;line-height:1.05}.marca i{flex:none}header nav{gap:.35rem}header nav a{padding-inline:.55rem!important;font-size:1.02rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (min-width:901px) and (max-width:1250px){#cinco .j{min-width:5.3em}}
+@media (min-width:600px) and (max-width:900px){.campo{margin-inline:auto}}
+@media (max-width:385px){.campo:not(#basket) .j{width:4.55rem;font-size:.76rem}}
+.ficha .cif{grid-column:1;grid-row:1/6;width:8rem;height:8rem;display:grid;place-items:center;background:var(--ac);color:var(--f);font:400 4rem/1 'Bebas'}.aporto p a{display:inline;font:600 1.08rem var(--con);white-space:nowrap;margin-left:.35rem}
+#futbol{scroll-margin:5.5rem 0 1rem}
+.salto{position:absolute;left:1rem;top:-5rem;z-index:20;padding:.6rem 1rem;background:#8e0727;color:#f5f3ef;font:600 1.1rem Barlow,sans-serif}.salto:focus{top:1rem}main:focus{outline:0}
+</style></head><body><a class="salto" href="#contenido">Ir al contenido</a>
+<header><a class="marca" href="#once"><i></i>Rubén Báez Ruiz</a><nav aria-label="Principal"><a href="trabajos/index.html">Trabajos</a><a href="doc/ruben-baez-ruiz-cv.pdf">CV</a><a class="lleno" href="mailto:rubenbaezruiz@gmail.com">Escríbeme</a></nav></header>
+<main id="contenido" tabindex="-1">
+<section id="once" aria-label="Once trabajos"><div class="tit"><h1><button data-l="def">Fútbol,</button> <button data-l="del">talento joven</button> <button data-l="med">y lo que rodea al juego</button></h1><p class="oficio">Soy periodista deportivo. Cuento en textos, gráficos y vídeos el fútbol, la cantera, el baloncesto y lo que pasa dentro de un club. Trabajo en CeutaTV y tengo formación en gestión y marketing deportivo.</p><p class="abierto">Abierto a ofertas de empleo, colaboraciones y encargos.</p></div>
+<div class="cancha"><div class="campo" id="futbol"><p class="guia">Este es mi once: elige un trabajo</p><svg fill="none" aria-hidden="true"></svg></div></div><article class="ficha" aria-live="polite"></article></section>
+<section id="yo" aria-label="Sobre mí"><img class="estadio" src="img/foto-murube-noche-2000.webp" width="2000" height="1502" alt="El estadio Alfonso Murube, en Ceuta, de noche">
+<div class="fila"><figure><img src="img/foto-radio-800.webp" width="800" height="1067" alt="Rubén Báez Ruiz ante un micrófono de radio"><figcaption>En el estudio de Radio Algeciras.</figcaption></figure>
+<div class="yo"><h2 class="g"><span>Una pasión.</span> <span>Una profesión.</span> <span>Distintas formas de contarlo.</span></h2><p>Cubro el día a día de la AD Ceuta FC en Segunda División. También me interesa cómo funciona un club, qué decisiones toma y qué lo une a su gente.</p><p class="suave">Antes: comunicación en el UCAM Murcia CB, Popular TV y 7TV en Murcia, y Federación de Baloncesto de Madrid.</p></div>
+<ul class="aporto"><li><h3>Escrito</h3><a href="trabajos/era-jose-juan-romero-siete-alineaciones/index.html">La era José Juan Romero en siete alineaciones</a><p>De Tercera a Segunda, en siete partidos.</p></li>
+<li><h3>En infografías</h3><a href="proyectos/20-promesas-laliga-2026-27/index.html">20 equipos, 20 promesas</a><p>Un nombre por cada club. <a href="infografias/index.html" aria-label="Ver todas las infografías">Ver todas</a></p></li>
+<li><h3>En vídeo</h3><a href="trabajos/se-puede-salvar-el-ceuta/index.html">¿Se puede salvar el Ceuta?</a><p>Dos piezas de medio minuto. <a href="videos/index.html" aria-label="Ver todos los vídeos">Ver todos</a></p></li>
+<li><h3>Preguntando</h3><a href="trabajos/chus-trujillo-regreso-a-ceuta/index.html">Entrevista a Chus Trujillo</a><p>El regreso a Ceuta de un técnico del ascenso.</p></li>
+<li><h3>En la radio</h3><a href="https://cadenaser.com/audio/ser_algeciras_serdeportivoscampodegibraltar_20261126_152000_160000/" target="_blank" rel="noopener">SER Deportivos Campo de Gibraltar y Ceuta</a><p>Hablando del Ceuta el 26 de noviembre de 2026. Desde el minuto 25:07.</p></li></ul></div></section>
+<section id="cinco" aria-label="Contacto y más"><div class="campo" id="basket"><svg fill="none" aria-hidden="true"></svg></div>
+<div class="txt"><h2 class="g">¿Hablamos?</h2><p>Si tienes algo en mente, escríbeme y lo vemos.</p><p>También vengo del baloncesto: desde 2013 escribo en <a href="proyectos/baezket/index.html">@Baezket</a>, mi proyecto propio, y entre 2014 y 2021 publiqué en <a href="proyectos/sphera-sports/index.html">Sphera Sports</a>.</p>
+<a class="correo" href="mailto:rubenbaezruiz@gmail.com">rubenbaezruiz@gmail.com</a><p class="redes" id="redes"><a href="https://x.com/RubenBaezR">@RubenBaezR en X</a><a href="https://www.linkedin.com/in/rubenbaezruiz/">LinkedIn</a><a href="https://www.instagram.com/rubenbaezr">Instagram</a><a href="https://x.com/Baezket">@Baezket en X</a></p>
+<p class="legal"><a href="aviso-legal/index.html">Aviso legal</a> · © 2026 Rubén Báez Ruiz</p></div></section></main>
+<script>
+const I='img/'
+const XI=[ // linea, metros x, metros y, nombre, titulo, pregunta, medio, enlace, imagen
+['med',34,92.5,'Common Goal','Responsabilidad social en el fútbol: el caso de Common Goal','¿Qué puede aprender un club de quienes usan el fútbol para ayudar?','Trabajo de fin de máster','','#1 %'],
+['def',8.5,71.5,'La era José Juan Romero','La era José Juan Romero en siete alineaciones históricas','¿Cabe una etapa entera en siete partidos?','CeutaTV · Reportaje','','foto-ascenso-fuenlabrada-800.webp'],
+['def',25,78.5,'¿Se puede salvar el Ceuta?','¿Se puede salvar el Ceuta? Esto dicen los precedentes','¿Cuántos equipos se han salvado en una situación así?','CeutaTV · Análisis y vídeo','','salvacion-info-13-puntos-1080.webp'],
+['def',43,78.5,'¿Cuánto vale el Ceuta?','¿Cuánto vale la AD Ceuta FC?','¿Cuánto vale un club recién llegado al fútbol profesional?','CeutaTV · Reportaje','','articulo-valor-ceuta-1078.webp'],
+['def',59.5,71.5,'Beñat San José','Beñat San José, un trotamundos a los mandos del Eibar','¿Quién es el entrenador que llegó a Eibar dando la vuelta al mundo?','CeutaTV · Perfil','','articulo-san-jose-972.webp'],
+['med',17,41,'La camiseta del Celta','Celta: identidad y pertenencia a través de una camiseta','¿Por qué se agota una camiseta?','LinkedIn · Análisis','','#1809'],
+['med',34,52.5,'Las reglas de la FIFA','La FIFA cambia las reglas del mercado de fichajes','¿Qué cambia para un club modesto cuando la FIFA reescribe los traspasos?','CeutaTV · Reportaje','','articulo-fifa-1078.webp'],
+['med',51,41,'El dueño del Castellón','¿Quién es ‘Bob’ Voulgaris? El dueño del CD Castellón','¿Cómo acaba un jugador de póker siendo dueño de un club?','CeutaTV · Perfil','','articulo-voulgaris-1153.webp'],
+['del',10.5,22,'2026, ocho nombres','2026, ocho nombres: lo que escribí y lo que pasó después','¿Qué fue de los futbolistas sobre los que escribí en 2026?','X, Instagram y LinkedIn · Balance y vídeo','trabajos/2026-ocho-nombres/index.html','2026-portada-540.webp'],
+['del',34,10,'20 promesas','20 equipos, 20 promesas de LaLiga','¿A quién conviene seguir en cada club de LaLiga?','X · Serie','','promesas-portada-1122.webp'],
+['del',57.5,22,'Mundial sub-17','Mundial sub-17, Catar 2026','¿Cómo se sigue un Mundial de futbolistas que aún no conoces?','X e Instagram · Cobertura y vídeo','','mundial-sub17-xi-final-880.webp']]
+const V=[ // base, alero, escolta, ala-pivot y pivot
+[7.5,8.75,'Qué aporto','que-puedo-aportar/index.html'],[2.5,5.9,'Portfolio','doc/ruben-baez-ruiz-portfolio.pdf'],[12.6,6.7,'CV','doc/ruben-baez-ruiz-cv.pdf'],[12.05,3,'Contacto','mailto:rubenbaezruiz@gmail.com'],[3.08,2.1,'@Baezket','proyectos/baezket/index.html']]
+const MX=[7.5,2.4,12.7,12.25,2.72]
+const LOCAL={0:'trabajos/common-goal-responsabilidad-social-en-el-futbol/index.html',1:'trabajos/era-jose-juan-romero-siete-alineaciones/index.html',2:'trabajos/se-puede-salvar-el-ceuta/index.html',3:'trabajos/cuanto-vale-la-ad-ceuta-fc/index.html',4:'trabajos/benat-san-jose-trotamundos-eibar/index.html',5:'trabajos/celta-identidad-y-pertenencia/index.html',6:'trabajos/fifa-cambia-las-reglas-del-mercado-de-fichajes/index.html',7:'trabajos/quien-es-bob-voulgaris/index.html',8:'trabajos/2026-ocho-nombres/index.html',9:'proyectos/20-promesas-laliga-2026-27/index.html',10:'proyectos/mundial-sub-17-catar-2026/index.html'},dir=j=>LOCAL[XI.indexOf(j)]||j[7]+'/index.html'
+const $=s=>document.querySelector(s),futbol=$('#futbol'),basket=$('#basket'),ficha=$('.ficha'),lineas=document.querySelectorAll('h1 button'),movil=matchMedia('(max-width:900px)')
+const arco=(x,y,r,a,b)=>Array.from({length:61},(_,i)=>{const g=(a+(b-a)*i/60)*Math.PI/180;return[x+r*Math.cos(g),y+r*Math.sin(g)]})
+// Futbol: 68 x 105 m. Baloncesto: media pista FIBA, 15 x 14 m, con el aro al fondo
+const F=[[[0,0],[68,0],[68,105],[0,105],[0,0]],[[0,52.5],[68,52.5]],arco(34,52.5,9.15,0,360),[[13.84,0],[13.84,16.5],[54.16,16.5],[54.16,0]],[[24.84,0],[24.84,5.5],[43.16,5.5],[43.16,0]],arco(34,11,9.15,37,143),[[13.84,105],[13.84,88.5],[54.16,88.5],[54.16,105]],[[24.84,105],[24.84,99.5],[43.16,99.5],[43.16,105]],arco(34,94,9.15,217,323),arco(0,0,2.2,0,90),arco(68,0,2.2,90,180),arco(68,105,2.2,180,270),arco(0,105,2.2,270,360)]
+const LB=11.8,B=[[[0,0],[15,0],[15,LB],[0,LB],[0,0]],[[5.05,0],[5.05,5.8],[9.95,5.8],[9.95,0]],arco(7.5,5.8,1.8,0,180),[[14.1,0],...arco(7.5,1.575,6.75,12.1,167.9),[.9,0]],[[6.6,1.2],[8.4,1.2]],arco(7.5,1.575,.225,0,360),arco(7.5,1.575,1.25,0,180),arco(7.5,LB,1.8,180,360)]
+function pinta(el,LX,LY,rayas,puntos,v){const p=([x,y])=>{const t=y/LY,s=1/(1/v.r+t*(1-1/v.r));return[v.W/2+(x/LX-.5)*v.W*s,(s-v.r)/(1-v.r)*v.H]},d=l=>'M'+l.map(q=>p(q).map(n=>n.toFixed(2)).join(' ')).join('L'),svg=el.querySelector('svg')
+ svg.setAttribute('viewBox',`0 0 ${v.W} ${v.H}`);svg.innerHTML=rayas.map(l=>`<path vector-effect="non-scaling-stroke" stroke="var(--l)" stroke-width="1.25" d="${d(l)}"/>`).join('')
+ el.querySelectorAll('.j').forEach((a,i)=>{const[x,y]=p(puntos[i]);a.style.left=x/v.W*100+'%';a.style.top=y/v.H*100+'%'})}
+function todo(){const m=movil.matches;pinta(futbol,68,105,F,XI.map(j=>[j[1],j[2]]),m?{W:100,H:138,r:.84}:{W:150,H:108,r:.72});pinta(basket,15,LB,B,m?V.map((v,i)=>[MX[i],v[1]]):V,m?{W:100,H:92,r:.8}:{W:150,H:94,r:.74})}
+function ver(i){const j=XI[i];futbol.querySelectorAll('.j').forEach((a,k)=>a.classList.toggle('on',k===i));ficha.classList.toggle('sin',!j[8]);ficha.innerHTML=(!j[8]?'':j[8][0]==='#'?`<b class="cif" aria-hidden="true">${j[8].slice(1)}</b>`:`<img src="${I+j[8]}" alt="">`)+`<h2>${j[4]}</h2><p>${j[5]}</p><span class="pie">${j[6]}</span><a href="${dir(j)}">Abrir el trabajo</a>`}
+let fija=null;const elige=i=>{fija=null;marca(null);ver(i)}
+const pon=(a,i)=>{a.onmouseenter=a.onfocus=()=>elige(i);a.onclick=e=>{if(movil.matches||matchMedia('(hover:none)').matches){e.preventDefault();elige(i);ficha.scrollIntoView({block:'nearest'})}}}
+XI.forEach((j,i)=>{const a=document.createElement('a');a.className='j';a.dataset.l=j[0];a.href=dir(j);a.textContent=j[3];pon(a,i);futbol.append(a)})
+V.forEach(v=>{const a=document.createElement('a');a.className='j';a.href=v[3];a.textContent=v[2];basket.append(a)})
+function marca(l){futbol.classList.toggle('filtro',!!l);futbol.querySelectorAll('.j').forEach(a=>a.classList.toggle('linea',a.dataset.l===l));lineas.forEach(b=>b.classList.toggle('on',b.dataset.l===l))}
+lineas.forEach(b=>{b.onmouseenter=()=>marca(b.dataset.l);b.onmouseleave=()=>marca(fija);b.onclick=()=>{fija=fija===b.dataset.l?null:b.dataset.l;marca(fija);if(fija){ver(XI.findIndex(j=>j[0]===fija));if(movil.matches)futbol.scrollIntoView({block:'nearest'})}}})
+movil.onchange=todo;todo();ver(9)
+</script></body></html>
