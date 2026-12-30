@@ -29,7 +29,10 @@ figure img,figure video{width:100%;height:auto;display:block}figcaption{font-siz
 .cara{--h:clamp(26rem,37vw,37rem);display:grid;grid-template-columns:minmax(0,1fr) calc(var(--h)*.8) calc(var(--h)*.5625);gap:clamp(1.2rem,2.4vw,2.4rem);padding:4rem 0;border-top:1px solid var(--fil);align-items:start}
 .cara h2{font-size:clamp(2.7rem,4.3vw,4.7rem)}.cara .t{position:sticky;top:6rem}.cara .t p{margin-top:1rem;max-width:34ch;font-size:1.18rem}
 .cara button{all:unset;display:block;cursor:zoom-in;width:100%}.cara button:focus-visible{outline:2px solid var(--ac);outline-offset:4px}.cara img,.cara video{box-shadow:0 0 0 1px #ddd6ce}.cara video{aspect-ratio:9/16;background:#fff}
-dialog{border:0;padding:0;margin:auto;background:none;max-width:96vw;max-height:96svh}dialog img{max-width:96vw;max-height:96svh;width:auto;height:auto;cursor:zoom-out}dialog::backdrop{background:#1b1716e0}
+dialog{border:0;padding:0;margin:auto;background:none;max-width:96vw;max-height:100svh;overflow:visible}dialog img{display:block;max-width:96vw;max-height:96svh;width:auto;height:auto;cursor:zoom-out}
+.cerrar{position:fixed;right:1rem;top:1rem;z-index:1;min-height:2.75rem;padding:.4rem 1.1rem;border:0;background:var(--ac);color:#f5f3ef;font:600 1.12rem var(--con);cursor:pointer}.cerrar:focus-visible{outline:2px solid #f5f3ef;outline-offset:2px}
+@media(max-width:900px){dialog{width:100vw;max-width:100vw;height:100svh;margin:0}.lupa{width:100%;height:100%;overflow:auto;overscroll-behavior:contain;padding:4.5rem 0 1rem}dialog img{width:200vw;max-width:none;max-height:none;cursor:auto}dialog.entera img{width:100vw}}
+dialog::backdrop{background:#1b1716e0}
 .sigue{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);column-gap:clamp(2rem,5vw,5rem);align-items:center;padding:4rem 0;border-top:1px solid var(--fil)}
 .sigue h2{font-size:clamp(2.7rem,4.3vw,4.7rem)}.sigue ul{list-style:none;padding:0;margin-top:1.6rem}.sigue li{padding:.75rem 0;border-top:1px solid var(--fil)}.sigue li a{font:600 1.36rem/1.2 var(--con);color:var(--ac)}.sigue li p{color:var(--s);font-style:italic}
 .sigue .j{font-size:clamp(.84rem,1.1vw,1.25rem)}.j.aqui{background:var(--ac);color:var(--f);box-shadow:none}.j.aqui:after{background:var(--amb);width:3.4rem}a.j:hover{background:var(--ac);color:var(--f);box-shadow:none}a.j:hover:after{background:var(--amb);width:3.4rem}
