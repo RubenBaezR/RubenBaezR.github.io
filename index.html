@@ -110,4 +110,4 @@ V.forEach(v=>{const a=document.createElement('a');a.className='j';a.href=v[3];a.
 function marca(l){futbol.classList.toggle('filtro',!!l);futbol.querySelectorAll('.j').forEach(a=>a.classList.toggle('linea',a.dataset.l===l));lineas.forEach(b=>b.classList.toggle('on',b.dataset.l===l))}
 lineas.forEach(b=>{b.onmouseenter=()=>marca(b.dataset.l);b.onmouseleave=()=>marca(fija);b.onclick=()=>{fija=fija===b.dataset.l?null:b.dataset.l;marca(fija);if(fija){ver(XI.findIndex(j=>j[0]===fija));if(movil.matches)futbol.scrollIntoView({block:'nearest'})}}})
 movil.onchange=todo;todo();ver(9)
-</script></body></html>
+</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7734ab770515446cab85bf645aacd935"}'></script></body></html>

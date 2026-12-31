@@ -11,4 +11,4 @@ const ficha=document.querySelector('.ficha'),L=document.querySelectorAll('.cols 
 function ver(a){L.forEach(b=>b.classList.toggle('on',a===b));const i=a.dataset.i;ficha.classList.toggle('sin',!i);ficha.innerHTML=(i?`<img src="${i}" alt="">`:'')+`<div><h3>${a.dataset.t}</h3><p>${a.querySelector('i').textContent}</p></div>`}
 L.forEach(a=>a.onmouseenter=a.onfocus=()=>ver(a));ver(document.querySelector('.cols section:nth-child(2) a'))
 const dlg=document.querySelector('dialog'),lupa=dlg.querySelector('.lupa');document.querySelectorAll('.amp').forEach(b=>b.onclick=e=>{e.preventDefault();const i=b.querySelector('img'),d=lupa.firstElementChild;d.src=i.src;d.alt=i.alt;dlg.classList.remove('entera');dlg.showModal();lupa.scrollTo(0,0)});dlg.onclick=e=>{if(e.target.tagName==='IMG'&&matchMedia('(max-width:900px)').matches)dlg.classList.toggle('entera');else dlg.close()}
-</script></body></html>
+</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7734ab770515446cab85bf645aacd935"}'></script></body></html>
